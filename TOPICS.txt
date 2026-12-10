@@ -1,0 +1,16 @@
+hearts-of-iron-4
+hearts-of-iron-4-windows
+hearts-of-iron-4-offline
+hearts-of-iron-4-tool
+hearts-of-windows
+hearts-of-offline
+hearts-of-tool
+hoi4
+save-editor
+savegame
+hearts-of-iron-4-save-editor
+hearts-of-iron-4-config-editor
+hearts-of-iron-4-profile-manager
+hearts-of-iron-4-save-editor-windows
+hoi4-save-editor
+hearts-of-iron-4-country-stats
